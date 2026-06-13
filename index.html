@@ -147,15 +147,39 @@
   footer p{color:var(--muted);font-size:.8rem}
 
   @media(max-width:768px){
-    nav{padding:1rem 1.5rem}
+    nav{padding:.75rem 1rem}
     .nav-links{display:none}
+    .logo-full{display:none}
+    .nav-cta{padding:.45rem .8rem;font-size:.8rem}
+    .hero{min-height:auto;padding:7rem 1.25rem 4rem}
+    .hero-stats{gap:1.5rem;margin-top:3rem}
+    .stat{flex:1 1 40%}
+    .hud-section,.features,.adsb-section,.arch-section,.benefits,.apps-section{padding:4rem 1.25rem}
+    .slogan-section{padding:5rem 1.25rem}
+    .section-header{margin-bottom:2.5rem}
     .hud-wrap,.adsb-hero{grid-template-columns:1fr;gap:2rem}
     .features-grid,.ai-examples{grid-template-columns:1fr}
     .sensors-grid,.params-grid{grid-template-columns:repeat(2,1fr)}
     .benefits-grid{grid-template-columns:1fr}
     .adsb-benefits{grid-template-columns:repeat(2,1fr)}
     .apps-list{grid-template-columns:repeat(3,1fr)}
-    footer{flex-direction:column;gap:1rem;text-align:center}
+    footer{padding:2rem 1.25rem;flex-direction:column;gap:1rem;text-align:center}
+    footer>div:last-child{align-items:center!important}
+  }
+
+  @media(max-width:480px){
+    h1{font-size:2.15rem}
+    h1 br,.hud-text h2 br,.adsb-intro h2 br{display:none}
+    .badge{font-size:.66rem;letter-spacing:.06em;padding:.35rem .7rem;text-align:left}
+    .hero-sub{font-size:.95rem}
+    .hero-btns,.cta-row{width:100%;flex-direction:column}
+    .btn-primary,.btn-ghost{width:100%;justify-content:center}
+    .hero-stats{gap:1rem}
+    .stat-n{font-size:1.65rem}
+    .hud-display{aspect-ratio:4/3}
+    .feat-card,.ai-block,.benefit-card{padding:1.5rem}
+    .sensors-grid,.params-grid,.adsb-benefits,.apps-list{grid-template-columns:1fr}
+    .sensor-card[style*="display:flex"]{align-items:flex-start!important;padding:1.25rem!important}
   }
 </style>
 </head>
